@@ -3,3 +3,6 @@ pandas
 matplotlib
 python-docx
 openpyxl
+scikit-learn
+numpy
+plotly
